@@ -118,7 +118,7 @@ La respuesta tiene el siguiente formato
 ```javascript
 [
  { “id” : 1 , “nombre” : “piscina” , “precio”: 10 , “unidad” : “por_dia”  },
- { “id” : 2 , “nombre” : “restaurante” , “precio” : NULL , “unidad” : NULL }
+ { “id” : 2 , “nombre” : “restaurante” , “precio” : null , “unidad” : null }
 ]
 
 ```
@@ -134,7 +134,7 @@ Nos tenéis que pasar esto:
  "fecha_salida" : “2020-02-15”,
  "importe" : 400,
  "regimen" : “no_aplica”, // Valores posibles:"no_aplica","media_pension","pension_completa","todo_incluido"
- "cliente_id" : NULL, // Si la reserva es anónima ponéis NULL sino pues el id del cliente
+ "cliente_id" : null, // Si la reserva es anónima ponéis null sino pues el id del cliente
  "hotel_id" : 11,
  "tipo_hab_id" : 9
 }
