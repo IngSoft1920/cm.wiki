@@ -125,7 +125,7 @@ El formato de la url es /hotel/servicios/{hotel_id}, en el ejemplo de la línea 
 ]
 
 ```
-
+### API funcionando, hecha por Julio Castro
 
 
 # Enviar reserva a cm
