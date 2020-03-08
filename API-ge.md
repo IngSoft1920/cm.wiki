@@ -31,7 +31,7 @@ Si no ha habido problemas, os responderemos con el id generado para dicho client
 ### API funcionando, hecha por Julio Castro
 
 # Hacer login
-### http://piedrafita.ls.fi.upm.es:7000/login  (POST)
+### http://piedrafita.ls.fi.upm.es:7000/cliente/login  (POST)
 Este es el formato que tenéis que enviarnos:
 ```javascript
 {
