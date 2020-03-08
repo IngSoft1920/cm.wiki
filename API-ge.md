@@ -55,7 +55,7 @@ Si no han habido problemas, entonces os responderemos con la info del cliente:
 ### API funcionando, hecha por Julio Castro
 
 # Recibir de cm todos los hoteles
-### http://piedrafita.ls.fi.upm.es:7000/hotel  (GET)
+### http://piedrafita.ls.fi.upm.es:7000/hotel/ge  (GET)
 
 Los enviaremos en el siguiente formato:
 ```javascript
