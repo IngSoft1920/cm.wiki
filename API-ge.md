@@ -115,7 +115,9 @@ La respuesta tiene el siguiente formato
 
 
 # Recibir de cm los servicios de un hotel
-### http://piedrafita.ls.fi.upm.es:7000/hotel?id=21 (GET)
+### http://piedrafita.ls.fi.upm.es:7000/hotel/servicios/21 (GET)
+El formato de la url es /hotel/servicios/{hotel_id}, en el ejemplo de la línea anterior os devolveríamos los servicios del hotel con hotel_id=21
+
 ```javascript
 [
  { “id” : 1 , “nombre” : “piscina” , “precio”: 10 , “unidad” : “por_dia”  },
