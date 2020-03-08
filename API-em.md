@@ -1,0 +1,192 @@
+# Errores
+Cuando algo vaya mal mandaremos un mensaje de error en el siguiente formato:
+```javascript
+{
+  "error" : "Contraseña incorrecta"  // Aquí el mensaje será diferente según el caso, lógicamente
+}
+```
+
+
+# Enviar a cm un cliente (registro)
+### http://piedrafita.ls.fi.upm.es:7000/cliente  (POST)
+
+Este es el formato que tenéis que enviarnos:
+```javascript
+{
+  "nombre" : "Juan",
+  "apellidos" : "Rodríguez López",
+  "DNI" : "51265703F",
+  "email" : "juan@gmail.com",
+  “telefono” : “1234567”,
+  “nacionalidad” : “España”,
+  "password" : "patata"
+}
+```
+Si no ha habido problemas, os responderemos con el id generado para dicho cliente, con este formato:
+```javascript
+{
+  "id":21
+}
+```
+
+
+# Hacer login
+### http://piedrafita.ls.fi.upm.es:7000/login  (POST)
+Este es el formato que tenéis que enviarnos:
+```javascript
+{
+  "email" : "juan@gmail.com",
+  "password" : "patata"
+}
+```
+Si no han habido problemas, entonces os responderemos con la info del cliente:
+```javascript
+{
+  “id” : 32,
+  "nombre" : "Juan",
+  "apellidos" : "Rodríguez López",
+  "DNI" : "51265703F",
+  "email" : "juan@gmail.com",
+  “telefono” : “1234567”,
+  “nacionalidad” : “España”,
+  "password" : "patata"
+}
+```
+
+# Recibir de cm todos los hoteles
+### http://piedrafita.ls.fi.upm.es:7000/hotel  (GET)
+
+Los enviaremos en el siguiente formato:
+```javascript
+[
+ {
+  "id" : 1,
+  "nombre" : "Sol Creciente",
+  "descripcion" : "Calurosa experiencia",
+  "estrellas" : 4,
+  "continente" : "Europa",
+  "pais" : "España",
+  "ciudad" : "Madrid",
+  "direccion" : "Calle Gran Vía,21",
+  “categorias” : [
+     {“categoria_id” : 1 , “nombre” : “pet-friendly” },
+     {“categoria_id” : 2 , “nombre” : “adult-only”}
+    ]
+ },
+ {
+  "id" : 2,
+  "nombre" : "Noche Creciente",
+  "descripcion" : "No tan calurosa experiencia",
+  "estrellas" : 3,
+  "continente" : "Europa",
+  "pais" : "España",
+  "ciudad" : "Madrid",
+  "direccion" : "Calle Sol,1",
+  “categorias” : [ ]
+ }
+]
+```
+
+
+# Recibir de cm los hoteles con habitaciones disponibles entre dos fechas
+### http://piedrafita.ls.fi.upm.es:7000/hotel?fecha_inicio=2020-02-10&fecha_fin=2020-02-15  (GET)
+El formato de la url es /hotel?fecha_inicio=yyyy-mm-dd&fecha_fin=yyyy-mm-dd
+La respuesta tiene el siguiente formato
+
+```javascript
+[
+ {
+  "hotel_id" : 1,
+  “habitaciones” : [
+     {"tipo_hab_id" : 1, "nombre": “normal”, "precio_total" : 300},
+     {"tipo_hab_id" : 2, "nombre" : “premium”, "precio_total" : 400}
+    ]
+ },
+ {
+  "hotel_id" : 2,
+  "habitaciones" : [
+     {"tipo_hab_id" : 1, "nombre": “normal”, "precio_total" : 100},
+     {"tipo_hab_id":3, "nombre" : "presidencial" , "precio_total" : 600}
+   ]
+ }
+]
+```
+
+
+# Recibir de cm los servicios de un hotel
+### http://piedrafita.ls.fi.upm.es:7000/hotel?id=21 (GET)
+```javascript
+[
+ { “id” : 1 , “nombre” : “piscina” , “precio”: 10 , “unidad” : “por_dia”  },
+ { “id” : 2 , “nombre” : “restaurante” , “precio” : NULL , “unidad” : NULL }
+]
+
+```
+
+
+
+# Enviar reserva a cm
+### http://piedrafita.ls.fi.upm.es:7000/reserva (POST)
+Nos tenéis que pasar esto:
+```javascript
+{
+ "fecha_entrada" : “2020-02-10”,
+ "fecha_salida" : “2020-02-15”,
+ "importe" : 400,
+ "regimen" : “no_aplica”, // Valores posibles:"no_aplica","media_pension","pension_completa","todo_incluido"
+ "cliente_id" : NULL, // Si la reserva es anónima ponéis NULL sino pues el id del cliente
+ "hotel_id" : 11,
+ "tipo_hab_id" : 9
+}
+```
+En la respuesta os mandaremos el id generado por la reserva:
+```javascript
+{
+  "id" : 21
+}
+```
+
+
+# Recibir de cm las reservas asociadas a un cliente
+### http://piedrafita.ls.fi.upm.es:7000/reserva?cliente_id=10 (GET)
+
+Responderemos así:
+```javascript
+[
+ {
+  reserva_id : 21,
+  hotel_id : 1 ,
+  tipo_hab : “normal”,
+  regimen : “no_aplica”,
+  importe : “300”,
+  fecha_entrada : “2020-02-10”,
+  fecha_salida : “2020-02-15”,
+ },
+ {
+  reserva_id : 10,
+  hotel_id : 14 ,
+  tipo_hab : “premium”,
+  regimen : “media_pension”,
+  importe : “750”,
+  fecha_entrada : “2020-07-10”,
+  fecha_salida : “2020-07-15”,
+ }
+]
+```
+# Cancelar una reserva
+### http://piedrafita.ls.fi.upm.es:7000/eliminarReserva?id=10 (GET)
+Se eliminará la reserva con id = 10 (en este ejemplo)
+
+# Reaizar valoración
+### http://piedrafita.ls.fi.upm.es:7000/valoracion (POST)
+
+Nos tenéis que mandar esto:
+```javascript
+{
+  cliente_id:1,
+  hotel_id : 2,
+  cabecera : “Muy bueno”,
+  cuerpo : “Maravilloso…”,
+  nota : 5
+}
+```
