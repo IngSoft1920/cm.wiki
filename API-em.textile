@@ -41,24 +41,24 @@ http://piedrafita.ls.fi.upm.es:7000/login  (GET)
 *Los enviaremos en el siguiente formato: (en este
 [
  {
-  "id":1,
-  "nombre":"Sol Creciente",
-  "descripcion":"Calurosa experiencia",
-  "estrellas":4,
-  "continente":"Europa",
-  "pais":"España",
-  "ciudad":"Madrid",
-  "direccion":"Calle Gran Vía,21"
+  "id" : 1,
+  "nombre" : "Sol Creciente",
+  "descripcion" : "Calurosa experiencia",
+  "estrellas" : 4,
+  "continente" : "Europa",
+  "pais" : "España",
+  "ciudad" : "Madrid",
+  "direccion" : "Calle Gran Vía,21"
  },
  {
-  "id":2,
-  "nombre":"Noche Creciente",
-  "descripcion":"No tan calurosa experiencia",
-  "estrellas":3,
-  "continente":"Europa",
-  "pais":"España",
-  "ciudad":"Madrid",
-  "direccion":"Calle Sol,1"
+  "id" : 2,
+  "nombre" : "Noche Creciente",
+  "descripcion" : "No tan calurosa experiencia",
+  "estrellas" : 3,
+  "continente" : "Europa",
+  "pais" : "España",
+  "ciudad" : "Madrid",
+  "direccion" : "Calle Sol,1"
  }
 ]
 ---------------------------------------------------------------
