@@ -52,6 +52,7 @@ Si no han habido problemas, entonces os responderemos con la info del cliente:
   "password" : "patata"
 }
 ```
+### API funcionando, hecha por Julio Castro
 
 # Recibir de cm todos los hoteles
 ### http://piedrafita.ls.fi.upm.es:7000/hotel  (GET)
