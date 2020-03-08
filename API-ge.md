@@ -136,7 +136,8 @@ Nos tenéis que pasar esto:
  "regimen" : “no_aplica”, // Valores posibles:"no_aplica","media_pension","pension_completa","todo_incluido"
  "cliente_id" : null, // Si la reserva es anónima ponéis null sino pues el id del cliente
  "hotel_id" : 11,
- "tipo_hab_id" : 9
+ "tipo_hab_id" : 9,
+ "numero_acompanantes" : 21
 }
 ```
 En la respuesta os mandaremos el id generado por la reserva:
