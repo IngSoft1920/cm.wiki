@@ -7,7 +7,7 @@ Cuando algo vaya mal mandaremos un mensaje de error en el siguiente formato:
 ```
 
 
-# Enviar a cm un cliente (registro) --> Hecha por Julio Castro
+# Enviar a cm un cliente (registro)
 ### http://piedrafita.ls.fi.upm.es:7000/cliente  (POST)
 
 Este es el formato que tenéis que enviarnos:
@@ -28,7 +28,7 @@ Si no ha habido problemas, os responderemos con el id generado para dicho client
   "id":21
 }
 ```
-
+### API funcionando, hecha por Julio Castro
 
 # Hacer login
 ### http://piedrafita.ls.fi.upm.es:7000/login  (POST)
