@@ -18,3 +18,4 @@ Nos tenéis que enviar lo siguiente:
   “empleado_id” : 21
 }
 ```
+### API hecha, por Julio Castro (falta probar funcionamiento)
