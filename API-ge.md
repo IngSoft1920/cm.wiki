@@ -149,7 +149,7 @@ En la respuesta os mandaremos el id generado por la reserva:
   "id" : 21
 }
 ```
-
+### API funcionando, hecha por Julio Castro
 
 # Recibir de cm las reservas asociadas a un cliente
 ### http://piedrafita.ls.fi.upm.es:7000/reserva?cliente_id=10 (GET)
