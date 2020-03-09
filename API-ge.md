@@ -178,6 +178,8 @@ Responderemos así:
  }
 ]
 ```
+### API funcionando, hecha por Julio Castro
+
 # Cancelar una reserva
 ### http://piedrafita.ls.fi.upm.es:7000/eliminarReserva?id=10 (GET)
 Se eliminará la reserva con id = 10 (en este ejemplo)
