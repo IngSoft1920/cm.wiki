@@ -11,7 +11,7 @@ Cuando algo vaya mal mandaremos un mensaje de error en el siguiente formato:
 Nos tenéis que enviar lo siguiente:
 ```javascript
 {
-  ausencia_id : 21,
+  "ausencia_id" : 21,
   “motivo” : “vacaciones”,   //Siempre será “vacaciones” o bien “baja”
   “fecha_inicio” : “2020-03-01”,
   “fecha_fin” : “2020-03-08”,
