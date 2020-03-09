@@ -183,6 +183,8 @@ Responderemos así:
 # Cancelar una reserva
 ### http://piedrafita.ls.fi.upm.es:7000/reserva/eliminar/10 (POST)
 El formato de la url es /reserva/eliminar/{reserva_id}, en el ejemplo de la línea anterior se eliminará la reserva con reserva_id = 10
+### API funcionando, hecha por Julio Castro
+
 
 # Reaizar valoración
 ### http://piedrafita.ls.fi.upm.es:7000/valoracion (POST)
