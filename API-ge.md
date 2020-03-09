@@ -152,7 +152,8 @@ En la respuesta os mandaremos el id generado por la reserva:
 ### API funcionando, hecha por Julio Castro
 
 # Recibir de cm las reservas asociadas a un cliente
-### http://piedrafita.ls.fi.upm.es:7000/reserva?cliente_id=10 (GET)
+### http://piedrafita.ls.fi.upm.es:7000/reserva/cliente/10 (GET)
+El formato de la url es /reserva/cliente/{cliente_id}, en el ejemplo de la línea anterior os devolveríamos las reservas del cliente con cliente_id=21
 
 Responderemos así:
 ```javascript
