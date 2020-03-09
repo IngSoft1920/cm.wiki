@@ -181,8 +181,8 @@ Responderemos así:
 ### API funcionando, hecha por Julio Castro
 
 # Cancelar una reserva
-### http://piedrafita.ls.fi.upm.es:7000/eliminarReserva?id=10 (GET)
-Se eliminará la reserva con id = 10 (en este ejemplo)
+### http://piedrafita.ls.fi.upm.es:7000/reserva/eliminar/10 (GET)
+El formato de la url es /reserva/eliminar/{reserva_id}, en el ejemplo de la línea anterior se eliminará la reserva con reserva_id = 10
 
 # Reaizar valoración
 ### http://piedrafita.ls.fi.upm.es:7000/valoracion (POST)
