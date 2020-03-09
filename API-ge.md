@@ -192,10 +192,10 @@ El formato de la url es /reserva/eliminar/{reserva_id}, en el ejemplo de la lín
 Nos tenéis que mandar esto:
 ```javascript
 {
-  cliente_id:1,
-  hotel_id : 2,
-  cabecera : “Muy bueno”,
-  cuerpo : “Maravilloso…”,
-  nota : 5
+  "cliente_id" :1,
+  "hotel_id" : 2,
+  "cabecera" : “Muy bueno”,
+  "cuerpo" : “Maravilloso…”,
+  "nota" : 5
 }
 ```
