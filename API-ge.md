@@ -90,8 +90,8 @@ Los enviaremos en el siguiente formato:
 ### API funcionando, hecha por Julio Castro
 
 # Recibir de cm los hoteles con habitaciones disponibles entre dos fechas
-### http://piedrafita.ls.fi.upm.es:7000/hotel?fecha_inicio=2020-02-10&fecha_fin=2020-02-15  (GET)
-El formato de la url es /hotel?fecha_inicio=yyyy-mm-dd&fecha_fin=yyyy-mm-dd
+### http://piedrafita.ls.fi.upm.es:7000/hotel/disponibles?fecha_inicio=2020-02-10&fecha_fin=2020-02-15  (GET)
+El formato de la url es /hotel/disponibles?fecha_inicio=yyyy-mm-dd&fecha_fin=yyyy-mm-dd
 La respuesta tiene el siguiente formato
 
 ```javascript
