@@ -128,7 +128,7 @@ El formato de la url es /hotel/servicios/{hotel_id}, en el ejemplo de la línea 
 ### API funcionando, hecha por Julio Castro
 
 
-# Enviar reserva a cm
+# Enviar reserva a cm (NO ANÓNIMA)
 ### http://piedrafita.ls.fi.upm.es:7000/reserva (POST)
 Nos tenéis que pasar esto:
 ```javascript
@@ -137,7 +137,7 @@ Nos tenéis que pasar esto:
  "fecha_salida" : “2020-02-15”,
  "importe" : 400,
  "regimen" : “no_aplica”, // Valores posibles:"no_aplica","media_pension","pension_completa","todo_incluido"
- "cliente_id" : null, // Si la reserva es anónima ponéis null sino pues el id del cliente
+ "cliente_id" : 14,
  "hotel_id" : 11,
  "tipo_hab_id" : 9,
  "numero_acompanantes" : 21
@@ -149,7 +149,29 @@ En la respuesta os mandaremos el id generado por la reserva:
   "id" : 21
 }
 ```
-### API funcionando, hecha por Julio Castro
+
+# Enviar reserva ANÓNIMA a cm
+### http://piedrafita.ls.fi.upm.es:7000/reserva/anonima (POST)
+Nos tenéis que pasar esto:
+```javascript
+{
+ "fecha_entrada" : “2020-02-10”,
+ "fecha_salida" : “2020-02-15”,
+ "importe" : 400,
+ "regimen" : “no_aplica”, // Valores posibles:"no_aplica","media_pension","pension_completa","todo_incluido"
+ "email_cliente" : "juan@gmail.com",
+ "hotel_id" : 11,
+ "tipo_hab_id" : 9,
+ "numero_acompanantes" : 21
+}
+```
+En la respuesta os mandaremos el id generado por la reserva y del cliente asociado (el cliente sólo tendrá relleno el email, al hacer check-in hará falta solicitar su nombre,apellidos,etc para completar los datos):
+```javascript
+{
+  "id_reserva" : 21,
+  "cliente_id" : 27
+}
+```
 
 # Recibir de cm las reservas asociadas a un cliente
 ### http://piedrafita.ls.fi.upm.es:7000/reserva/cliente/10 (GET)
