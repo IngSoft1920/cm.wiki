@@ -149,6 +149,7 @@ En la respuesta os mandaremos el id generado por la reserva:
   "id" : 21
 }
 ```
+### API funcionando, hecha por Julio Castro
 
 # Enviar reserva ANÓNIMA a cm
 ### http://piedrafita.ls.fi.upm.es:7000/reserva/anonima (POST)
@@ -172,6 +173,7 @@ En la respuesta os mandaremos el id generado por la reserva y del cliente asocia
   "cliente_id" : 27
 }
 ```
+### API funcionando, hecha por Julio Castro
 
 # Recibir de cm las reservas asociadas a un cliente
 ### http://piedrafita.ls.fi.upm.es:7000/reserva/cliente/10 (GET)
