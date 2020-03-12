@@ -177,7 +177,7 @@ En la respuesta os mandaremos el id generado por la reserva y del cliente asocia
 
 # Recibir de cm las reservas asociadas a un cliente
 ### http://piedrafita.ls.fi.upm.es:7000/reserva/cliente/10 (GET)
-El formato de la url es /reserva/cliente/{cliente_id}, en el ejemplo de la línea anterior os devolveríamos las reservas del cliente con cliente_id=21
+El formato de la url es /reserva/cliente/{cliente_id}, en el ejemplo de la línea anterior os devolveríamos las reservas del cliente con cliente_id=10
 
 Responderemos así:
 ```javascript
