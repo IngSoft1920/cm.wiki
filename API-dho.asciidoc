@@ -1,0 +1,24 @@
+
+## Cliente asociado a una reserva
+### http://piedrafita.ls.fi.upm.es:7000/cliente/reserva (GET)
+
+### Recibimos: 
+```Java
+{
+  "reserva_id" : 1
+}
+```
+
+### Enviamos:
+``` Java
+{
+  "cliente_id" : 1,
+  "nombre" : "Guillermo",
+  "apellidos" : "Muñoz",
+  "DNI" : "12345678l",
+  "email" : "yo@hotmai.com",
+  "password" : "contraseña",
+  "nacionalidad" : "Español",
+  "telefono" : "674672792"
+}
+```
