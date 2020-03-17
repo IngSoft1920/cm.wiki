@@ -23,4 +23,4 @@
 }
 ```
 
-### API funcionando, hecha por Julio Castro
+### API funcionando, hecha por Guillermo Muñoz
