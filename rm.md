@@ -1,5 +1,5 @@
 # getDatosHotel(Date fecha)
-Devuelve devuelve id, ciudad, tipo de habitaciones, nota feedback, regimen de comidas, ocupación y política del hotel.
+Devuelve devuelve id, ciudad, tipo de habitaciones, nota feedback, regimen de comidas, ocupación y (política del hotel, para próximo sprint).
 
 ***
 
