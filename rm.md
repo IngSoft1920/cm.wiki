@@ -39,7 +39,7 @@ Cambia el valor del estado de del id correspondiente de la tabla Peticion, no de
 
 ***
 
-# Peticion: get()
+# Peticion: getPeticiones()
 Devuelve todas las peticiones de la tabla Peticion.
 
 *Terminado--> Está en dao/PeticionDAO
