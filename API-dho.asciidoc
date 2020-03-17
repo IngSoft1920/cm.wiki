@@ -22,4 +22,5 @@
   "telefono" : "674672792"
 }
 ```
-### Recibimos: 
+
+### API funcionando, hecha por Julio Castro
