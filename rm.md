@@ -6,7 +6,7 @@ Devuelve devuelve id, ciudad, tipo de habitaciones, nota feedback, regimen de co
 # setPrecio(id_hotel, tipo_habitacion, fecha, precio)
 Inserta el precio en la base de datos, no devuelve nada.
 
-*TErminado--> Está en dao/Precio_Habitacion
+*Terminado--> Está en dao/Precio_Habitacion
 
 ***
 
