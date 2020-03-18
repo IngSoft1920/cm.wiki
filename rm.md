@@ -18,7 +18,7 @@ Cada una de estas Properties a su vez tendrán los siguientes campos: <br>
 	 	
 *Este método está en HotelDAO
 
-OBSERVACIONES:							 
+OBSERVACIONES							 
 -Lo de política de hotel lo dejaremos para más adelante <br>
 -Os damos los tipos de cada atributo del Properties porque para cogerlos vais a ir teniendo que hacer casts pues
 el método get os devuelve un Object. Por ejemplo:
@@ -28,7 +28,7 @@ el método get os devuelve un Object. Por ejemplo:
   Properties p = dao.getDatosRM().get(0);
   Map<Date,Double> ocupacion =  (Map<Date,Double>) p.get("ocupacion");
 ```
-
+*Terminado--> Está en dao/HotelDAO
 ***
 
 # setPrecio(id_hotel, tipo_habitacion, fecha, precio)
