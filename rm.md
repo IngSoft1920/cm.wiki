@@ -1,5 +1,30 @@
-# getDatosHotel(fecha)
-Devuelve devuelve id, ciudad, tipo de habitaciones, nota feedback, regimen de comidas, ocupación y (política del hotel, para próximo sprint).
+# getDatosRM()
+Devuelve un List<Properties>, cada Properties tiene los siguientes campos:
+
+-id : int  // Del hotel
+-ciudad : String
+-nota : double
+-ocupacion : Map<Date,Double> // Cada ocupación viene dada en porcentaje (ej: [2020-02-01,0.25] -> el
+                              // hotel tiene tiene ocupado un cuarto de sus habitaciones ese día). Esta hecho
+                              // para que se os de la ocupación desde el día actual hasta dentro de un año
+                              // pero se puede modificar para que os de un intervalo más corto (que es
+                              // recomendable pues el método con 365 días tarda bastante)
+
+-habitaciones : List<Properties> // Cada una de estas Properties a su vez tendrán los siguientes campos:
+     --id: int // Del tipo de habitación
+     --nombre: String
+     --capacidad: int
+	 	
+*Este método está en HotelDAO
+
+OBSERVACIONES:							 
+-Lo de política de hotel lo dejaremos para más adelante
+-Os damos los tipos de cada atributo del Properties porque para cogerlos vais a ir teniendo que hacer casts pues
+el método get os devuelve un Object. Por ejemplo:
+
+```java
+  HotelDAO dao = new HotelDAO();
+```
 
 ***
 
