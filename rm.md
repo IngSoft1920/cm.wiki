@@ -16,8 +16,6 @@ Cada una de estas Properties a su vez tendrán los siguientes campos: <br>
      --nombre: String <br>
      --capacidad: int <br>
 	 	
-*Este método está en HotelDAO
-
 OBSERVACIONES							 
 -Lo de política de hotel lo dejaremos para más adelante <br>
 -Os damos los tipos de cada atributo del Properties porque para cogerlos vais a ir teniendo que hacer casts pues
