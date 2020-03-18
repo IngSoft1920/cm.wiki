@@ -9,9 +9,9 @@ Devuelve un List<Properties>, cada Properties tiene los siguientes campos:
 Cada ocupación viene dada en porcentaje (ej: [2020-02-01,0.25] -> el hotel tiene tiene ocupado un cuarto de sus habitaciones ese día). Esta hecho para que se os de la ocupación desde el día actual hasta dentro de un año
 pero se puede modificar para que os de un intervalo más corto (que es recomendable pues el método con 365 días tarda bastante)
 
--habitaciones : List<Properties> <br>
+-habitaciones : List&#60;Properties&#62; <br>
 
-Cada una de estas Properties a su vez tendrán los siguientes campos:
+Cada una de estas Properties a su vez tendrán los siguientes campos: <br>
      --id: int // Del tipo de habitación <br>
      --nombre: String <br>
      --capacidad: int <br>
@@ -19,12 +19,14 @@ Cada una de estas Properties a su vez tendrán los siguientes campos:
 *Este método está en HotelDAO
 
 OBSERVACIONES:							 
--Lo de política de hotel lo dejaremos para más adelante
+-Lo de política de hotel lo dejaremos para más adelante <br>
 -Os damos los tipos de cada atributo del Properties porque para cogerlos vais a ir teniendo que hacer casts pues
 el método get os devuelve un Object. Por ejemplo:
 
 ```java
   HotelDAO dao = new HotelDAO();
+  Properties p = dao.getDatosRM().get(0);
+  Map<Date,Double> ocupacion =  (Map<Date,Double>) p.get("ocupacion");
 ```
 
 ***
