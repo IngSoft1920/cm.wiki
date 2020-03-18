@@ -1,5 +1,5 @@
 # getDatosRM()
-Devuelve un List<Properties>, cada Properties tiene los siguientes campos:
+Devuelve un List&#60;Properties&#62;, cada Properties tiene los siguientes campos:
 
 -id : int // Del hotel
 -ciudad : String  <br>
