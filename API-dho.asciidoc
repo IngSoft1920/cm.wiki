@@ -2,7 +2,7 @@
 ## Cliente asociado a una reserva
 ### http://piedrafita.ls.fi.upm.es:7000/reserva/cliente/7 (GET)
 
-El formato de la url es /reserva/cliente/{cliente_id}
+El formato de la url es /reserva/cliente/{reserva_id}
 
 ### Enviamos:
 ``` Java
