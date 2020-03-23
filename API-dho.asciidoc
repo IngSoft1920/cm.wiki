@@ -7,7 +7,7 @@ El formato de la url es /reserva/getCliente/{reserva_id}
 ### Enviamos:
 ``` Java
 {
-  "cliente_id" : 1,
+  "cliente_id" : 7,
   "nombre" : "Guillermo",
   "apellidos" : "Muñoz",
   "DNI" : "12345678l",
