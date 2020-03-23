@@ -13,7 +13,7 @@ El formato de la url es /reserva/getCliente/{reserva_id}
   "DNI" : "12345678l",
   "email" : "yo@hotmai.com",
   "password" : "contraseña",
-  "nacionalidad" : "Español",
+  "nacionalidad" : "España",
   "telefono" : "674672792"
 }
 ```
