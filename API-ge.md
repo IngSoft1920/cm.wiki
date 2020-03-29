@@ -121,8 +121,8 @@ El formato de la url es /hotel/servicios/{hotel_id}, en el ejemplo de la línea 
 
 ```javascript
 [
- { “id” : 1 , “nombre” : “piscina” , “precio”: 10 , “unidad” : “por_dia”  },
- { “id” : 2 , “nombre” : “restaurante” , “precio” : null , “unidad” : null }
+ { “id” : 1 , “nombre” : “piscina” , “precio”: 10 , “unidad_medida” : “por_dia”  },
+ { “id” : 2 , “nombre” : “restaurante” , “precio” : null , “unidad_medida” : null }
 ]
 
 ```
