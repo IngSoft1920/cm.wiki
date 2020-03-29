@@ -13,8 +13,8 @@ pero se puede modificar para que os de un intervalo más corto (que es recomenda
 
 Cada una de estas Properties a su vez tendrán los siguientes campos: <br>
      --id: int // Del tipo de habitación <br>
-     --nombre: String <br>
-     --capacidad: int <br>
+     --nombre_tipo: String <br>
+     --num_disponibles: int // Esto sería su capacidad de ese tipo <br>
 	 	
 OBSERVACIONES <br>						 
 -Lo de política de hotel lo dejaremos para más adelante <br>
