@@ -112,6 +112,7 @@ La respuesta tiene el siguiente formato
  }
 ]
 ```
+### API "funcionando" (no es realista con los datos pero funciona), hecha por Julio Castro
 
 
 # Recibir de cm los servicios de un hotel
