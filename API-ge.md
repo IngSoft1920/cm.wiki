@@ -70,8 +70,8 @@ Los enviaremos en el siguiente formato:
   "ciudad" : "Madrid",
   "direccion" : "Calle Gran Vía,21",
   “categorias” : [
-     {“categoria_id” : 1 , “nombre” : “pet-friendly” },
-     {“categoria_id” : 2 , “nombre” : “adult-only”}
+     {“id” : 1 , “nombre” : “pet-friendly” },
+     {“id” : 2 , “nombre” : “adult-only”}
     ]
  },
  {
