@@ -17,16 +17,7 @@ El formato de la url es /reserva/getCliente/{reserva_id}
   "telefono" : "674672792"
 }
 ```
-
 ### API funcionando, hecha por Guillermo Muñoz
-
-# Errores
-Cuando algo vaya mal mandaremos un mensaje de error en el siguiente formato:
-```javascript
-{
-  "error" : "soy un mensaje de error"  // Aquí el mensaje será diferente según el caso, lógicamente
-}
-```
 
 # Enviar ausencia a cm
 ### http://piedrafita.ls.fi.upm.es:7000/ausencia (POST)
@@ -55,15 +46,6 @@ El formato de la url es /clientes
 {"id":4,"nombre":"luis"}]
 
 ### API funcionando, hecha por Jacobo
-
-# Errores
-Cuando algo vaya mal mandaremos un mensaje de error en el siguiente formato:
-```javascript
-{
-  "error" : "Contraseña incorrecta"  // Aquí el mensaje será diferente según el caso, lógicamente
-}
-```
-
 
 # Enviar a cm un cliente (registro)
 ### http://piedrafita.ls.fi.upm.es:7000/cliente  (POST)
