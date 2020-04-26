@@ -31,7 +31,7 @@ Nos tenéis que enviar lo siguiente:
   “empleado_id” : 21
 }
 ```
-### API hecha, por Julio Castro (falta probar funcionamiento)
+### API hecha, por Julio Castro
 
 ## Cliente asociado a una reserva
 ### http://piedrafita.ls.fi.upm.es:7000/clientes (GET)
