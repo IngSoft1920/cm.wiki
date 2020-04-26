@@ -276,3 +276,28 @@ Nos tenéis que mandar esto:
 ```
 ### API funcionando, hecha por Julio Castro
 
+# Obtener preferencias de un cliente
+### http://piedrafita.ls.fi.upm.es:7000/preferencias/1 (GET)
+La url es /preferencias/{cliente_id}
+
+Respondemos así:
+```javascript
+{
+  "preferencias" : "alergia al tomate, sábanas azules, café muy caliente"
+}
+```
+Si el cliente no tiene preferencias se devuelve null 
+### API funcionando, hecha por Julio Castro
+
+# Registrar nuevas preferencias a un cliente
+### http://piedrafita.ls.fi.upm.es:7000/preferencias/1 (POST)
+La url es /preferencias/{cliente_id}
+
+Nos tenéis que mandar esto:
+```javascript
+{
+  "preferencias" : "miedo a las arañas,amante del vino"
+}
+```
+*Las preferencias separadas por comas
+### API funcionando, hecha por Julio Castro
