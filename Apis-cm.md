@@ -39,11 +39,12 @@ Nos tenéis que enviar lo siguiente:
 El formato de la url es /clientes
 
 ### Enviamos:
-``` Java
+```javascript
 [{"id":1,"nombre":"Juan"},
 {"id":2,"nombre":"Alfonso"},
 {"id":3,"nombre":"gorka"},
 {"id":4,"nombre":"luis"}]
+```
 
 ### API funcionando, hecha por Jacobo
 
