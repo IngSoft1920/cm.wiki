@@ -169,7 +169,6 @@ El formato de la url es /hotel/servicios/{hotel_id}, en el ejemplo de la línea 
 ```
 ### API funcionando, hecha por Julio Castro
 
-
 # Enviar reserva a cm (NO ANÓNIMA)
 ### http://piedrafita.ls.fi.upm.es:7000/reserva (POST)
 Nos tenéis que pasar esto:
@@ -215,6 +214,30 @@ En la respuesta os mandaremos el id generado por la reserva y del cliente asocia
 {
   "id_reserva" : 21,
   "cliente_id" : 27
+}
+```
+### API funcionando, hecha por Julio Castro
+
+# Enviar reserva a cm desde hotel (para dho)
+### http://piedrafita.ls.fi.upm.es:7000/reserva/dho (POST)
+Nos tenéis que pasar esto:
+```javascript
+{
+ "fecha_entrada" : “2020-02-10”,
+ "fecha_salida" : “2020-02-15”,
+ "importe" : 400,
+ "regimen" : “no_aplica”, // Valores posibles:"no_aplica","media_pension","pension_completa","todo_incluido"
+ "cliente_id" : 14,
+ "hotel_id" : 11,
+ "tipo_hab_id" : 9,
+ "numero_acompanantes" : 21,
+ "metodo_pago" : "efectivo"  // Valores posibles: "efectivo","pagado"
+}
+```
+En la respuesta os mandaremos el id generado por la reserva:
+```javascript
+{
+  "id" : 21
 }
 ```
 ### API funcionando, hecha por Julio Castro
