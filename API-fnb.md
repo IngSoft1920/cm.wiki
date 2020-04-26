@@ -1,5 +1,5 @@
 ## Cliente asociado a una reserva
-### http://piedrafita.ls.fi.upm.es:7000/reserva/getCliente/7 (GET)
+### http://piedrafita.ls.fi.upm.es:7000/clientes (GET)
 
 El formato de la url es /clientes
 
