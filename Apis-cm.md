@@ -225,7 +225,6 @@ Nos tenéis que pasar esto:
 {
  "fecha_entrada" : “2020-02-10”,
  "fecha_salida" : “2020-02-15”,
- "importe" : 400,
  "regimen" : “no_aplica”, // Valores posibles:"no_aplica","media_pension","pension_completa","todo_incluido"
  "cliente_id" : 14,
  "hotel_id" : 11,
