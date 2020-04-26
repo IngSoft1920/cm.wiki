@@ -182,7 +182,8 @@ Nos tenéis que pasar esto:
  "cliente_id" : 14,
  "hotel_id" : 11,
  "tipo_hab_id" : 9,
- "numero_acompanantes" : 21
+ "numero_acompanantes" : 21,
+ "metodo_pago" : "efectivo"  // Valores posibles: "efectivo","pagado"
 }
 ```
 En la respuesta os mandaremos el id generado por la reserva:
@@ -205,7 +206,8 @@ Nos tenéis que pasar esto:
  "email_cliente" : "juan@gmail.com",
  "hotel_id" : 11,
  "tipo_hab_id" : 9,
- "numero_acompanantes" : 21
+ "numero_acompanantes" : 21,
+ "metodo_pago" : "pagado"  // Valores posibles: "efectivo","pagado"
 }
 ```
 En la respuesta os mandaremos el id generado por la reserva y del cliente asociado (el cliente sólo tendrá relleno el email, al hacer check-in hará falta solicitar su nombre,apellidos,etc para completar los datos):
