@@ -346,4 +346,5 @@ Nos tenéis que mandar esto:
   }
 ]
 ```
+Esto nos lo manda dho todas las noches luego la fecha es la de recibimiento
 ### Api not working yet, waiting for dho
