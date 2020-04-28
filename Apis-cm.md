@@ -329,23 +329,21 @@ Nos tenéis que mandar esto:
 
 Nos tenéis que mandar esto:
 ```javascript
-{
-  [
-    {
-     "importe": "int",
-     "pagado": "boolean",  //true o false
-     "cantidad_consumida": "int", //De momento no
-     "servicio_id": "int",
-     "reserva_id": "int"
-    },
-    { //Ejemplo
-     "importe": 100,
-     "pagado": true,
-     "cantidad_consumida": 2,
-     "servicio_id": 1,
-     "reserva_id": 12
-    }
+[
+  {
+   "importe": "int",
+   "pagado": "boolean",  //true o false
+   "cantidad_consumida": "int", //De momento no
+   "servicio_id": "int",
+   "reserva_id": "int"
+  },
+  { //Ejemplo
+  "importe": 100,
+  "pagado": true,
+  "cantidad_consumida": 2,
+  "servicio_id": 1,
+  "reserva_id": 12
+  }
 ]
-}
 ```
 ### Api not working yet, waiting for dho
