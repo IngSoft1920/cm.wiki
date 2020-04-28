@@ -333,7 +333,7 @@ Nos tenéis que mandar esto:
   {
    "importe": "int",
    "pagado": "boolean",  //true o false
-   "cantidad_consumida": "int", //De momento no
+   "cantidad_consumida": "int",
    "servicio_id": "int",
    "reserva_id": "int"
   },
