@@ -334,14 +334,14 @@ Nos tenéis que mandar esto:
    "importe": "int",
    "pagado": "boolean",  //true o false
    "cantidad_consumida": "int",
-   "servicio_id": "int",
+   "nombre_servicio": "String",
    "reserva_id": "int"
   },
   { //Ejemplo
   "importe": 100,
   "pagado": true,
   "cantidad_consumida": 2,
-  "servicio_id": 1,
+  "nombre_servicio": "piscina",
   "reserva_id": 12
   }
 ]
