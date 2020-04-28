@@ -325,7 +325,7 @@ Nos tenéis que mandar esto:
 ### API funcionando, hecha por Julio Castro
 
 # Registrar facturas (reservas de servicios)
-### http://piedrafita.ls.fi.upm.es:7000/enviarFactura (POST)
+### http://piedrafita.ls.fi.upm.es:7000/facturas (POST)
 
 Nos tenéis que mandar esto:
 ```javascript
