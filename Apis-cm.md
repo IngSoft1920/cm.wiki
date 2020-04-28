@@ -258,7 +258,7 @@ Responderemos así:
   importe : “300”,
   fecha_entrada : “2020-02-10”,
   fecha_salida : “2020-02-15”,
-  valoracion: 4.2
+  valoracion: 4
  },
  {
   reserva_id : 10,
@@ -270,11 +270,11 @@ Responderemos así:
   importe : “750”,
   fecha_entrada : “2020-07-10”,
   fecha_salida : “2020-07-15”,
-  valoracion: -1.0
+  valoracion: -1
  }
 ]
 ```
-Nota: valoración es la media de las valoraciones de ese cliente en ese hotel. Si no hay ninguna valoración en cuestión ponemos -1.0 en ese campo (-1 en double)
+Nota: valoración es la media de las valoraciones de ese cliente en ese hotel (redondeado a int). Si no hay ninguna valoración en cuestión ponemos -1.0 en ese campo (-1 en double)
 ### API funcionando, hecha por Julio Castro
 
 # Cancelar una reserva
