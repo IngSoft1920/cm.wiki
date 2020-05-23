@@ -348,3 +348,28 @@ Nos tenéis que mandar esto:
 ```
 Esto nos lo manda dho todas las noches luego la fecha es la de recibimiento
 ### Api not working yet, waiting for dho
+
+
+# Registrar pedidos
+### http://piedrafita.ls.fi.upm.es:7000/pedido (POST)
+
+Nos tenéis que mandar esto:
+```javascript
+{
+  "fecha": "2020-03-25",
+  "hotel_id": 25,
+  "proveedor_id": 14
+  "productos": [
+    {
+      "producto_id": 1,
+      "cantidad": 30,
+      "especificaciones": null
+    },
+    {
+      "producto_id": 13,
+      "cantidad": 2,
+      "especificaciones": "en cajas pequeñas si es posible"
+    }
+  ]
+}
+```
