@@ -350,7 +350,7 @@ Esto nos lo manda dho todas las noches luego la fecha es la de recibimiento
 ### Api not working yet, waiting for dho
 
 
-# Registrar pedidos
+# Enviar a cm pedidos
 ### http://piedrafita.ls.fi.upm.es:7000/pedido (POST)
 
 Nos tenéis que mandar esto:
@@ -372,4 +372,55 @@ Nos tenéis que mandar esto:
     }
   ]
 }
+```
+
+# Recibir de cm los proveedores de un hotel junto con los productos
+### http://piedrafita.ls.fi.upm.es:7000/hotel-proveedores/{hotel_id} (GET)
+
+Respondemos con este formato:
+```javascript
+[
+  {
+    "proveedor_id": 1,
+    "empresa": "Vegetales SA",
+    "productos": [
+      {
+        "id": 10,
+        "nombre": "tomates",
+        "precio_venta": 300,
+        "unidad_medida": "tonelada"
+      },
+      {
+        "id": 11,
+        "nombre": "lechuga",
+        "precio_venta": 10,
+        "unidad_medida": "kilo"
+      }
+    ]
+  },
+  {
+    "proveedor_id": 3,
+    "empresa": "Licores SA"
+    "productos": [
+      {
+        "id": 20,
+        "nombre": "vino",
+        "precio_venta": 40,
+        "unidad_medida": "litro"
+      },
+      {
+        "id": 21,
+        "nombre": "ron",
+        "precio_venta": 80,
+        "unidad_medida": "litro"
+      },
+      {
+        "id": 21,
+        "nombre": "ron",
+        "precio_venta": 80,
+        "unidad_medida": "litro"
+      }
+    ]
+  }
+]
 ```
