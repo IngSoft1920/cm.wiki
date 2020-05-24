@@ -347,7 +347,7 @@ Nos tenéis que mandar esto:
 ]
 ```
 Esto nos lo manda dho todas las noches luego la fecha es la de recibimiento
-### Api not working yet, waiting for dho
+### Api funcionando, hecha por Julio Castro
 
 
 # Enviar a cm pedidos
@@ -373,6 +373,8 @@ Nos tenéis que mandar esto:
   ]
 }
 ```
+### Api funcionando, hecha por Jacobo Mata
+
 
 # Recibir de cm los proveedores de un hotel junto con los productos
 ### http://piedrafita.ls.fi.upm.es:7000/hotel-proveedores/{hotel_id} (GET)
@@ -424,3 +426,4 @@ Respondemos con este formato:
   }
 ]
 ```
+### Api funcionando, hecha por Guillermo Muñoz
